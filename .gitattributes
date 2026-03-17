@@ -1,0 +1,37 @@
+# Auto detect text files and perform LF normalization
+
+text=auto
+
+
+# TypeScript and JavaScript files
+*.ts text eol=lf
+*.tsx text eol=lf
+*.js text eol=lf
+*.jsx text eol=lf
+*.json text eol=lf
+
+# Documentation
+*.md text eol=lf
+*.txt text eol=lf
+
+# Configuration files
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.env* text eol=lf
+
+# Shell scripts
+*.sh text eol=lf
+
+# Git files
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Treat package-lock.json and yarn.lock as binary to avoid merge conflicts
+package-lock.json binary
+yarn.lock binary
+pnpm-lock.yaml binary
+pnpm-workspace.yaml binary
+
+# Treat .env files as binary to avoid accidental commits of sensitive information
+*.env binary
